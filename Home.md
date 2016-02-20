@@ -7,4 +7,7 @@ Requrired resources
 * Eclipse gnuarm utilities. Install from within Eclipse.
 * GCC ARM toolchain. I used gcc-arm-none-eabi-5_2-2015q4-20151219-win32.zip, https://launchpad.net/gcc-arm-embedded/+download
 * Mingw including Msys. Really only need make, ensure make is in the PATH. 
+* OpenOCD to download and debug the compiled binary.
+* The STM32F4-Discovery board.
+
 
