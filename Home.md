@@ -1,12 +1,10 @@
 # FreeRTOS on the STM32F4 Discovery board using a GNU ARM toolchain
 
+This project is based on FreeRTOS' demo project CORTEX_M4F_STM32F407ZG-SK. It has been modified to build using the resources listed below.
+
 Requrired resources
-* Eclipse
+* Eclipse (Eclipse Mars was used).
 * Eclipse gnuarm utilities. Install from within Eclipse.
 * GCC ARM toolchain. I used gcc-arm-none-eabi-5_2-2015q4-20151219-win32.zip, https://launchpad.net/gcc-arm-embedded/+download
-* Mingw (need make), ensure make is in the path
-
-
-
-
+* Mingw including Msys. Really only need make, ensure make is in the PATH. 
 
